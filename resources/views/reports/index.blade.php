@@ -81,7 +81,7 @@
                         <div class="flex h-44 w-full items-end">
                             <div
                                 class="w-full rounded-t-md transition {{ $monthNumber === $currentMonth ? 'bg-amber-400/80' : 'bg-neutral-700/50 hover:bg-neutral-600/60' }}"
-                                style="height: {{ $heightPercent }}%"
+                                style="--bar-height: {{ $heightPercent }}%"
                                 title="{{ now()->startOfYear()->addMonths($monthNumber - 1)->translatedFormat('F') }}: Rp {{ number_format($value, 0, ',', '.') }}"
                             ></div>
                         </div>

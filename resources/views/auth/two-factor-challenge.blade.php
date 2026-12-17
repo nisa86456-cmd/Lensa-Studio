@@ -44,11 +44,7 @@
                         <a href="{{ route('login') }}" class="font-medium text-amber-300 underline-offset-4 transition hover:text-amber-200 hover:underline">Kembali ke halaman masuk</a>
                     </p>
 
-                    <script>
-                        window.setTimeout(function () {
-                            window.location.reload();
-                        }, 5000);
-                    </script>
+<script src="{{ asset('js/two-factor-challenge.js') }}"></script>
                 @else
                     <h1 class="text-2xl font-semibold tracking-tight text-neutral-50">Verifikasi dua faktor</h1>
                     <p class="mt-1.5 text-sm leading-relaxed text-neutral-400">

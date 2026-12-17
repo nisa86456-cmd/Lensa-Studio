@@ -18,7 +18,7 @@ Route::get('/booking', [PublicBookingController::class, 'create'])
     ->name('booking.create');
 Route::post('/booking', [PublicBookingController::class, 'store'])
     ->middleware('throttle:10,1')
-    ->name('booking.store');q11111111111111111111111111
+    ->name('booking.store');
 Route::get('/booking/sukses', [PublicBookingController::class, 'success'])
     ->name('booking.success');
 Route::post('/booking/sukses/konfirmasi', [PublicBookingController::class, 'confirmSuccessTerms'])

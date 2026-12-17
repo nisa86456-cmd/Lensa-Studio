@@ -9,6 +9,11 @@
 }
 
 @layer components {
+    /* Bar chart height from CSS custom property */
+    [style*="--bar-height"] {
+        height: var(--bar-height);
+    }
+
     /* Kontrol formulir bertema gelap dengan aksen amber. */
     .form-label {
         @apply mb-2 block text-sm font-medium text-neutral-300;

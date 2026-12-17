@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Middleware\EnsureUserIsSuperAdmin;
+use App\Http\Middleware\HttpOnlyXsrfCookie;
 use App\Http\Middleware\LogoutInactiveUsers;
 use App\Http\Middleware\SecurityHeaders;
 use Illuminate\Foundation\Application;
@@ -18,6 +19,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->redirectGuestsTo(fn () => route('login'));
         $middleware->redirectUsersTo('/dashboard');
         $middleware->web(append: [
+            HttpOnlyXsrfCookie::class,
             SecurityHeaders::class,
             LogoutInactiveUsers::class,
         ]);

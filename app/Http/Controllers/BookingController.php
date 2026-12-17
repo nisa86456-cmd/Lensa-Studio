@@ -83,7 +83,7 @@ class BookingController extends Controller
 
         return redirect()
             ->route('bookings.index')
-            ->with('status', 'Booking untuk '.$booking->client->name.' berhasil dibuat.');
+            ->with('status', 'Booking berhasil dibuat.');
     }
 
     /**
@@ -107,7 +107,7 @@ class BookingController extends Controller
 
         return redirect()
             ->route('bookings.index')
-            ->with('status', 'Booking untuk '.$booking->client->name.' berhasil diperbarui.');
+            ->with('status', 'Booking berhasil diperbarui.');
     }
 
     /**
@@ -124,7 +124,7 @@ class BookingController extends Controller
 
         return redirect()
             ->route('bookings.index')
-            ->with('status', 'Booking '.$booking->client->name.' kini berstatus '.$status->label().'.');
+            ->with('status', 'Booking kini berstatus '.$status->label().'.');
     }
 
     /**
@@ -136,6 +136,6 @@ class BookingController extends Controller
 
         return redirect()
             ->route('bookings.index')
-            ->with('status', 'Booking untuk '.$booking->client->name.' berhasil dihapus.');
+            ->with('status', 'Booking berhasil dihapus.');
     }
 }

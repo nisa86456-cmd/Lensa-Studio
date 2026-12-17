@@ -56,7 +56,7 @@ class ClientController extends Controller
 
         return redirect()
             ->route('clients.index')
-            ->with('status', 'Klien '.$client->name.' berhasil ditambahkan.');
+            ->with('status', 'Klien berhasil ditambahkan.');
     }
 
     /**
@@ -78,7 +78,7 @@ class ClientController extends Controller
 
         return redirect()
             ->route('clients.index')
-            ->with('status', 'Data klien '.$client->name.' berhasil diperbarui.');
+            ->with('status', 'Data klien berhasil diperbarui.');
     }
 
     /**
@@ -91,11 +91,11 @@ class ClientController extends Controller
         } catch (QueryException) {
             return redirect()
                 ->route('clients.index')
-                ->with('error', 'Klien '.$client->name.' tidak dapat dihapus karena masih memiliki booking.');
+                ->with('error', 'Klien tidak dapat dihapus karena masih memiliki booking.');
         }
 
         return redirect()
             ->route('clients.index')
-            ->with('status', 'Klien '.$client->name.' berhasil dihapus.');
+            ->with('status', 'Klien berhasil dihapus.');
     }
 }

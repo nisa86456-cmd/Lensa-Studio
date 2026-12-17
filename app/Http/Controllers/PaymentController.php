@@ -61,7 +61,7 @@ class PaymentController extends Controller
 
         return redirect()
             ->route('payments.index')
-            ->with('status', 'Pembayaran '.$payment->booking->client->name.' sebesar Rp '.number_format($payment->amount, 0, ',', '.').' dikonfirmasi.');
+            ->with('status', 'Pembayaran berhasil dikonfirmasi.');
     }
 
     /**
@@ -73,6 +73,6 @@ class PaymentController extends Controller
 
         return redirect()
             ->route('payments.index')
-            ->with('error', 'Pembayaran '.$payment->booking->client->name.' ditolak.');
+            ->with('error', 'Pembayaran ditolak.');
     }
 }

@@ -28,8 +28,6 @@ class SecurityHeaders
         $response->headers->set('X-Frame-Options', 'DENY');
         $response->headers->remove('X-Powered-By');
 
-        $response->headers->set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
-
         return $response;
     }
 }
